@@ -1,4 +1,4 @@
-```css
+
 /* General Styling */
 * {
     box-sizing: border-box;
@@ -18,7 +18,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 30px;
+    padding: 19px 30px;
 }
 
 .logo {
@@ -201,4 +201,4 @@ footer {
         grid-template-columns: 1fr;
     }
 }
-```
+
