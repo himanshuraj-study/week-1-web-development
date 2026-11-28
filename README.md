@@ -31,5 +31,3 @@ A simple electronics shopping landing page that includes:
 ## Author
 
 
-
-kjgf
